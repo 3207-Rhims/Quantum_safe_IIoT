@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IOSHA: An Enhanced Hash Function for Secure and Efficient Key Generation in CRYSTALS-Dilithium for IoT – Quantum Safe IIoT</title>
+<meta name="description" content="IoT機器上のCRYSTALS-Dilithium署名方式で、安全かつ効率的な鍵生成を実現する拡張ハッシュ関数です。">
+<link rel="canonical" href="https://www.quantumsafeiiot.org/ja/research/iosha/">
+<link rel="alternate" hreflang="en" href="https://www.quantumsafeiiot.org/research/iosha/">
+<link rel="alternate" hreflang="ja" href="https://www.quantumsafeiiot.org/ja/research/iosha/">
+<link rel="alternate" hreflang="x-default" href="https://www.quantumsafeiiot.org/research/iosha/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="Quantum Safe IIoT">
+<meta property="og:title" content="IOSHA: An Enhanced Hash Function for Secure and Efficient Key Generation in CRYSTALS-Dilithium for IoT – Quantum Safe IIoT">
+<meta property="og:description" content="IoT機器上のCRYSTALS-Dilithium署名方式で、安全かつ効率的な鍵生成を実現する拡張ハッシュ関数です。">
+<meta property="og:url" content="https://www.quantumsafeiiot.org/ja/research/iosha/">
+<meta property="og:image" content="https://www.quantumsafeiiot.org/assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#212121">
+<link rel="icon" type="image/png" sizes="32x32" href="../../../assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&amp;display=swap">
+<link rel="stylesheet" href="../../../assets/css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+<script src="../../../assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へ移動</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../../">
+      <img src="../../../assets/img/logo-icon.png" alt="" width="38" height="40">
+      <span>Quantum Safe IIoT</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開く">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="メインナビゲーション">
+      <ul>
+        <li><a href="../../">ホーム</a></li>
+        <li><a href="../../quantum-threat/">量子脅威</a></li>
+        <li><a href="../../#approach">アプローチ</a></li>
+        <li><a href="../../#research" aria-current="page">研究</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+        <li class="language-switcher" aria-label="言語">
+          <a href="../../../research/iosha/" lang="en">EN</a>
+          <span aria-hidden="true">/</span>
+          <a class="is-active" href="./" lang="ja" aria-current="true">日本語</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="hero-meta"><span class="badge badge--light">公開済み</span><span>IEEE QCNC 2024 · 金沢</span></div>
+    <h1>IOSHA: An Enhanced Hash Function for Secure and Efficient Key Generation in CRYSTALS-Dilithium for IoT</h1>
+    <p>IoT機器上の耐量子署名に向けた、安全で効率的な鍵生成。</p>
+  </section>
+
+  <div class="page-body">
+    <div class="container">
+      <a class="link-strong" href="../../#research">← 研究一覧へ戻る</a>
+
+      <div class="research-layout">
+
+        <article class="research-main prose">
+<section>
+  <h2>概要</h2>
+  <p>IOSHAは、NISTによりML-DSAとして標準化された格子ベース耐量子署名方式CRYSTALS-Dilithiumにおいて、安全かつ効率的な鍵生成を実現する拡張ハッシュ関数です。特に、リソース制約のあるIoT機器を対象としています。本研究は、2024年に金沢で開催されたInternational Conference on Quantum Communications, Networking, and Computing（QCNC）で発表されました。</p>
+</section>
+<section>
+  <h2>要旨</h2>
+  <p>量子コンピューティングは実用化に近づく一方、既存の暗号システムに重大な課題をもたらします。このため、量子攻撃に耐える暗号プロトコルの標準化が進められ、NISTは格子ベースのデジタル署名方式CRYSTALS-Dilithiumを選定しました。多項式乗算の計算課題については進展があるものの、鍵生成におけるハッシュ処理の改善には研究上の空白が残っています。本研究では、動的なパラメータと定数を用いてSHAKE-256より安全性を高める最適化ハッシュ関数IOSHAを提案しました。IOSHAをCRYSTALS-Dilithiumの鍵生成へ統合することで、ハードウェア更新を必要とせず、MLWEベースの困難性に対する耐性を保ちながら、処理時間と安全性を改善します。</p>
+</section>
+        </article>
+
+        <aside class="research-aside" aria-label="論文情報">
+          <img src="../../../assets/img/research/iosha.jpg" alt="PQCの鍵を表すイラスト">
+          <div class="panel">
+            <h2>論文情報</h2>
+            <dl class="glance">
+            <div><dt>状態</dt><dd>公開済み</dd></div>
+            <div><dt>発表先</dt><dd>2024 International Conference on Quantum Communications, Networking, and Computing（QCNC）、金沢、日本 · pp. 244–252</dd></div>
+            <div><dt>著者</dt><dd>R. Borhan, M. D. Hossain, Y. Taenaka, Y. Kadobayashi</dd></div>
+            <div><dt>DOI</dt><dd>10.1109/QCNC62729.2024.00046</dd></div>
+            <div><dt>キーワード</dt><dd>CRYSTALS-Dilithium · ハッシュ関数 · 鍵生成 · IoT · PQC</dd></div>
+            </dl>
+          </div>
+          <a class="btn btn--block" href="https://doi.org/10.1109/QCNC62729.2024.00046">論文を読む <span aria-hidden="true">→</span></a>
+          <div class="panel panel--plain">
+          <h2>引用情報</h2>
+          <p lang="en">R. Borhan, M. D. Hossain, Y. Taenaka and Y. Kadobayashi, “IOSHA – An Enhanced Hash Function for Secure and Efficient Key Generation in CRYSTALS-Dilithium for IoT,” <em>2024 International Conference on Quantum Communications, Networking, and Computing (QCNC)</em>, Kanazawa, Japan, 2024, pp. 244–252, doi: 10.1109/QCNC62729.2024.00046.</p>
+        </div>
+        </aside>
+
+      </div>
+
+      <nav class="pager" aria-label="その他の研究">
+        <a class="link-strong" href="../../#research">← 研究一覧へ戻る</a>
+        <a class="link-strong" href="../dilisaes/">次へ：DILISAES →</a>
+      </nav>
+    </div>
+  </div>
+
+</main>
+
+<footer id="contact" class="site-footer">
+  <div class="container">
+    <h2>お問い合わせ</h2>
+    <p><strong>メール：</strong> <a href="mailto:rownak.borhan.qx4@naist.ac.jp">rownak.borhan.qx4@naist.ac.jp</a></p>
+    <p><strong>電話：</strong> +81 070 9173 1140</p>
+    <p><strong>所在地：</strong> 奈良先端科学技術大学院大学 サイバーレジリエンス研究室（IPlab）、〒630-0192 奈良県</p>
+    <p class="copyright">© IPLAB, NAIST. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -117,3 +117,10 @@ cd quantumsafeiiot-site
 python3 -m http.server 8000
 ```
 Then open http://localhost:8000. (Opening the HTML files by double-clicking works too, but folder links like `research/iosha/` only work through a server.)
+
+
+## English and Japanese pages
+
+English pages remain at the original URLs. Japanese pages mirror them under `ja/`.
+When changing page content, update both language versions and keep the EN / 日本語 links pointing to the corresponding page.
+The `<link rel="alternate" hreflang="...">` entries in each page and both language URLs in `sitemap.xml` help search engines discover the two versions.

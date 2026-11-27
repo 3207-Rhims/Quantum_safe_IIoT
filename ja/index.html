@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantum Safe IIoT – 産業IoTのための耐量子セキュリティ</title>
+<meta name="description" content="産業IoT向け耐量子計算機暗号の研究：産業システムに対する量子脅威、量子安全なアプローチ、公開済み・進行中の研究を紹介します。">
+<link rel="canonical" href="https://www.quantumsafeiiot.org/ja/">
+<link rel="alternate" hreflang="en" href="https://www.quantumsafeiiot.org/">
+<link rel="alternate" hreflang="ja" href="https://www.quantumsafeiiot.org/ja/">
+<link rel="alternate" hreflang="x-default" href="https://www.quantumsafeiiot.org/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="Quantum Safe IIoT">
+<meta property="og:title" content="Quantum Safe IIoT – 産業IoTのための耐量子セキュリティ">
+<meta property="og:description" content="産業IoT向け耐量子計算機暗号の研究：産業システムに対する量子脅威、量子安全なアプローチ、公開済み・進行中の研究を紹介します。">
+<meta property="og:url" content="https://www.quantumsafeiiot.org/ja/">
+<meta property="og:image" content="https://www.quantumsafeiiot.org/assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#212121">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&amp;display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+<script src="../assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">本文へ移動</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./">
+      <img src="../assets/img/logo-icon.png" alt="" width="38" height="40">
+      <span>Quantum Safe IIoT</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開く">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="メインナビゲーション">
+      <ul>
+        <li><a href="./" aria-current="page">ホーム</a></li>
+        <li><a href="./quantum-threat/">量子脅威</a></li>
+        <li><a href="./#approach">アプローチ</a></li>
+        <li><a href="./#research">研究</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+        <li class="language-switcher" aria-label="言語">
+          <a href="../" lang="en">EN</a>
+          <span aria-hidden="true">/</span>
+          <a class="is-active" href="./" lang="ja" aria-current="true">日本語</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <h1>量子安全な産業IoT：この10年の最優先課題</h1>
+  </section>
+
+  <section class="quote" aria-label="引用">
+    <div class="container container--narrow">
+      <img src="../assets/img/wef.jpg" alt="世界経済フォーラムのロゴ" width="800" height="449">
+      <blockquote>
+        <p>「量子コンピューティングは、多くの企業、デジタルインフラ、経済が依存する暗号を破る可能性があります。」</p>
+        <p><cite>— <strong>世界経済フォーラム サイバーセキュリティセンター</strong></cite></p>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="advancement" aria-labelledby="advancement-title">
+    <h2 id="advancement-title" class="section-title">量子コンピュータの進展</h2>
+    <div class="band band--advancement">
+      <div class="container container--narrow adv-grid">
+        <article class="adv-item">
+          <img src="../assets/img/majorana.jpg" alt="Microsoft Majorana 1量子チップ" width="600" height="600" loading="lazy">
+          <div>
+            <p>Microsoftは、Topological Coreアーキテクチャを採用した世界初の量子チップ<a href="https://news.microsoft.com/azure-quantum/">Majorana 1を発表しました</a>。同社は、数十年後ではなく数年以内に、産業規模の有意義な問題を解ける量子コンピュータの実現を目指しています。</p>
+            <a class="link-strong" href="https://news.microsoft.com/source/features/innovation/microsofts-majorana-1-chip-carves-new-path-for-quantum-computing/">詳しく読む</a>
+          </div>
+        </article>
+        <article class="adv-item">
+          <img src="../assets/img/willow.jpg" alt="Google Willow量子チップ" width="600" height="600" loading="lazy">
+          <div>
+            <p>Willowは、現在の<a href="https://www.olcf.ornl.gov/frontier/">最速クラスのスーパーコンピュータ</a>なら10<sup>25</sup>年を要する計算を、5分未満で実行しました。</p>
+            <a class="link-strong" href="https://blog.google/technology/research/google-willow-quantum-chip/">詳しく読む</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="threat" class="threat" aria-labelledby="threat-title">
+    <h2 id="threat-title" class="section-title">IIoTに迫る量子脅威</h2>
+    <div class="container container--narrow">
+      <img src="../assets/img/threat-iiot.jpg" alt="量子コンピュータの攻撃を受ける産業システムと鍵" width="600" height="600" loading="lazy">
+      <div class="threat-text">
+        <p>SCADA、スマートグリッド、パイプライン、工場設備などの産業IoTは、機器認証と制御命令の保護にRSAや楕円曲線暗号を利用しています。大規模量子コンピュータがShorのアルゴリズムを実行すれば、これらは破られる可能性があります。さらに攻撃者は、現在の暗号化通信を保存し、将来復号する「Harvest Now, Decrypt Later」をすでに実行できます。</p>
+        <p>産業機器は約20年にわたり稼働するため、量子安全なセキュリティへの移行は今すぐ始める必要があります。私たちは、こうした課題の解決を中心に研究しています。</p>
+        <a class="btn" href="quantum-threat/">記事を読む <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="approach" aria-labelledby="approach-title">
+    <h2 id="approach-title" class="section-title">私たちが提案する量子安全アプローチ</h2>
+    <div class="band band--approach">
+      <div class="container">
+        <p class="lead">量子時代のIIoTシステムを守るため、次の目標に重点を置いて研究しています。</p>
+        <ol class="objectives">
+        <li class="objective"><div class="num" aria-hidden="true">01</div><h3>古典攻撃と量子攻撃</h3><p>進化する脅威に対し、古典計算機と量子計算機の双方の攻撃に耐える暗号システムを目指します。</p></li>
+        <li class="objective"><div class="num" aria-hidden="true">02</div><h3>最適化された軽量ソリューション</h3><p>IIoT機器の限られた計算能力、メモリ、エネルギーに適した効率的な耐量子暗号を設計します。</p></li>
+        <li class="objective"><div class="num" aria-hidden="true">03</div><h3>長期的なセキュリティ</h3><p>平均19年稼働する産業システムに向け、長期間効率を維持し、前方秘匿性を備える暗号化と認証を設計します。</p></li>
+        <li class="objective"><div class="num" aria-hidden="true">04</div><h3>信頼性の確保</h3><p>量子耐性のある手法で機密性、完全性、認証を実現し、IIoTのセキュリティ、安全性、プライバシー、レジリエンス、信頼性を支えます。</p></li>
+        <li class="objective"><div class="num" aria-hidden="true">05</div><h3>効率的なセキュリティ</h3><p>主要業績評価指標に基づき、コストと性能の実用的なバランスを評価します。</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="research" class="research" aria-labelledby="research-title">
+    <h2 id="research-title" class="section-title">公開済み・進行中の研究</h2>
+    <p class="section-intro">産業システム向け量子安全暗号に関する査読済み成果と進行中の研究です。</p>
+    <div class="container cards">
+      <article class="card">
+        <img src="../assets/img/research/iosha.jpg" alt="PQCの鍵を表すイラスト" width="600" height="600" loading="lazy">
+        <div class="card-body"><div class="card-meta"><span class="badge badge--published">公開済み</span><span>IEEE QCNC 2024 · 金沢</span></div><h3>IOSHA: An Enhanced Hash Function for Secure and Efficient Key Generation in CRYSTALS-Dilithium for IoT</h3><p>IoT機器上のCRYSTALS-Dilithium署名方式において、鍵生成の安全性と効率を高める拡張ハッシュ関数です。</p><a class="link-strong" href="research/iosha/">詳しく見る →</a></div>
+      </article>
+      <article class="card">
+        <img src="../assets/img/research/dilisaes.jpg" alt="産業用バルブと制御盤" width="600" height="600" loading="lazy">
+        <div class="card-body"><div class="card-meta"><span class="badge badge--published">公開済み</span><span>SEC ITC 2025 · ルーマニア · Springer</span></div><h3>DILISAES: An Experimental Lattice-Based Post-Quantum Signcryption Scheme</h3><p>署名と暗号化を一つの処理に統合し、内部者攻撃にも安全な格子ベースのサインクリプション方式です。</p><a class="link-strong" href="research/dilisaes/">詳しく見る →</a></div>
+      </article>
+      <article class="card">
+        <img src="../assets/img/research/mirai-shield.jpg" alt="夜間の産業プラント" width="800" height="500" loading="lazy">
+        <div class="card-body"><div class="card-meta"><span class="badge badge--ongoing">査読中</span><span>PQC移行</span></div><h3>MIRAI Shield: Conduit-Aware PQC Migration Framework for IIoT</h3><p>Purdueモデルの各レベルを結ぶ産業コンジットを棚卸しし、PQCアルゴリズムと移行優先度を推奨するフレームワークです。</p><a class="link-strong" href="research/mirai-shield/">詳しく見る →</a></div>
+      </article>
+      <article class="card">
+        <img src="../assets/img/research/new-research.jpg" alt="発光する産業用ハードウェア" width="560" height="350" loading="lazy">
+        <div class="card-body"><div class="card-meta"><span class="badge badge--ongoing">査読中</span><span>テーブルトップ演習</span></div><h3>PQC移行テーブルトップ演習</h3><p>PQC移行に必要な実践的専門知識を身につけるため、大学生向けのテーブルトップ演習を設計しました。</p><a class="link-strong" href="research/new-research/">詳しく見る →</a></div>
+      </article>
+      <article class="card">
+        <img src="../assets/img/research/dilisaes-multi-receiver.jpg" alt="積み重ねられた産業用コンテナ" width="600" height="375" loading="lazy">
+        <div class="card-body"><div class="card-meta"><span class="badge badge--ongoing">進行中</span><span>サインクリプション</span></div><h3>Multi-Receiver DILISAES</h3><p>DILISAESを、連合学習や分散システムの安全な集約に向けたマルチユーザー・マルチレシーバ環境へ拡張します。</p><a class="link-strong" href="research/dilisaes-multi-receiver/">詳しく見る →</a></div>
+      </article>
+      <article class="card">
+        <img src="../assets/img/research/pqc-ppfl.jpg" alt="夜間の産業用配管設備" width="800" height="500" loading="lazy">
+        <div class="card-body"><div class="card-meta"><span class="badge badge--ongoing">進行中</span><span>進化型AI</span></div><h3>進化型AIによる暗号アルゴリズム自動証明</h3><p>EasyCryptなどの証明支援系を含め、耐量子暗号方式の安全性証明をより容易に構築・検証することを目指します。</p><a class="link-strong" href="research/pqc-ppfl/">詳しく見る →</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="mirai-shield" class="mirai-cta" aria-labelledby="mirai-shield-title">
+    <div class="container"><div class="mirai-cta__panel"><div class="mirai-cta__copy"><p class="mirai-cta__eyebrow">インタラクティブ移行フレームワーク</p><h2 id="mirai-shield-title">MIRAI Shield：PQC移行フレームワーク</h2><p>コンジットを考慮した実践的な耐量子セキュリティへの道筋を検討できます。MIRAI Shieldは、産業通信リンクを評価し、適切なPQCアルゴリズムを特定して、複雑なIIoT環境を優先順位付きの移行計画へ変換します。</p></div><a class="btn btn--mirai" href="http://54.65.201.146">MIRAI Shieldを試す <span aria-hidden="true">→</span></a></div></div>
+  </section>
+
+</main>
+
+<footer id="contact" class="site-footer">
+  <div class="container">
+    <h2>お問い合わせ</h2>
+    <p><strong>メール：</strong> <a href="mailto:rownak.borhan.qx4@naist.ac.jp">rownak.borhan.qx4@naist.ac.jp</a></p>
+    <p><strong>電話：</strong> +81 070 9173 1140</p>
+    <p><strong>所在地：</strong> 奈良先端科学技術大学院大学 サイバーレジリエンス研究室（IPlab）、〒630-0192 奈良県</p>
+    <p class="copyright">© IPLAB, NAIST. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
