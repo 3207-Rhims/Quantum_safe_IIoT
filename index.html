@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantum Safe IIoT – Post-Quantum Security for Industrial IoT</title>
+<meta name="description" content="Research on post-quantum cryptography for Industrial IoT: the quantum threat to industrial systems, our quantum-safe approach, and our published and ongoing work.">
+<link rel="canonical" href="https://www.quantumsafeiiot.org/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Quantum Safe IIoT">
+<meta property="og:title" content="Quantum Safe IIoT – Post-Quantum Security for Industrial IoT">
+<meta property="og:description" content="Research on post-quantum cryptography for Industrial IoT: the quantum threat to industrial systems, our quantum-safe approach, and our published and ongoing work.">
+<meta property="og:url" content="https://www.quantumsafeiiot.org/">
+<meta property="og:image" content="https://www.quantumsafeiiot.org/assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#212121">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&amp;display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./">
+      <img src="assets/img/logo-icon.png" alt="" width="38" height="40">
+      <span>Quantum Safe IIoT</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="./" aria-current="page">Home</a></li>
+        <li><a href="quantum-threat/">Quantum Threat</a></li>
+        <li><a href="#approach">Our Approach</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <h1>Quantum-Safe Industrial IoT: This Decade's Top Priority</h1>
+  </section>
+
+  <section class="quote" aria-label="Quote">
+    <div class="container container--narrow">
+      <img src="assets/img/wef.jpg" alt="World Economic Forum logo" width="800" height="449">
+      <blockquote>
+        <p>“Quantum computing has the potential to break the encryption on which most enterprises, digital infrastructures, and economies rely.”</p>
+        <p><cite>— <strong>World Economic Forum Centre for Cybersecurity</strong></cite></p>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="advancement" aria-labelledby="advancement-title">
+    <h2 id="advancement-title" class="section-title">Quantum Computers Advancement</h2>
+    <div class="band band--advancement">
+      <div class="container container--narrow adv-grid">
+        <article class="adv-item">
+          <img src="assets/img/majorana.jpg" alt="Microsoft Majorana 1 quantum chip" width="600" height="600" loading="lazy">
+          <div>
+            <p>Microsoft today <a href="https://news.microsoft.com/azure-quantum/">introduced Majorana 1</a>, the world’s first quantum chip powered by a new Topological Core architecture that it expects will realize quantum computers capable of solving meaningful, industrial-scale problems in years, not decades.</p>
+            <a class="link-strong" href="https://news.microsoft.com/source/features/innovation/microsofts-majorana-1-chip-carves-new-path-for-quantum-computing/">Read More</a>
+          </div>
+        </article>
+        <article class="adv-item">
+          <img src="assets/img/willow.jpg" alt="Google Willow quantum chip" width="600" height="600" loading="lazy">
+          <div>
+            <p>Willow performed a computation in under five minutes that would take one of today’s <a href="https://www.olcf.ornl.gov/frontier/">fastest supercomputers</a> 10<sup>25</sup> or 10 septillion years.</p>
+            <a class="link-strong" href="https://blog.google/technology/research/google-willow-quantum-chip/">Read More</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="threat" class="threat" aria-labelledby="threat-title">
+    <h2 id="threat-title" class="section-title">Quantum Threat Towards IIoT</h2>
+    <div class="container container--narrow">
+      <img src="assets/img/threat-iiot.jpg" alt="Industrial systems and a lock under attack from a quantum computer" width="600" height="600" loading="lazy">
+      <div class="threat-text">
+        <p>Industrial IoT — from SCADA and smart grids to pipelines and factory floors — relies on RSA and elliptic-curve cryptography to authenticate devices and protect commands. A large-scale quantum computer running Shor’s algorithm could break both, and attackers can already harvest encrypted traffic today to decrypt it later.</p>
+        <p>Because industrial equipment stays in service for close to two decades, the move to quantum-safe security has to start now. Our articles look at where today’s industrial protocols and standards are exposed, and what to do about it.</p>
+        <a class="btn" href="quantum-threat/">Read our articles <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="approach" aria-labelledby="approach-title">
+    <h2 id="approach-title" class="section-title">Our Proposed Quantum Safe Approach</h2>
+    <div class="band band--approach">
+      <div class="container">
+        <p class="lead">To secure IIoT systems in the quantum age, our research focuses on the following objectives:</p>
+        <ol class="objectives">
+        <li class="objective">
+          <div class="num" aria-hidden="true">01</div>
+          <h3>Classical and Quantum Attacks</h3>
+          <p>A cryptographic system that stays robust against both classical and quantum adversaries as threats evolve.</p>
+        </li>
+        <li class="objective">
+          <div class="num" aria-hidden="true">02</div>
+          <h3>Optimized and Lightweight Solutions</h3>
+          <p>Efficient quantum-resistant cryptography tailored to the tight compute, memory and energy budgets of IIoT devices.</p>
+        </li>
+        <li class="objective">
+          <div class="num" aria-hidden="true">03</div>
+          <h3>Long-Term Security</h3>
+          <p>Industrial systems average a 19-year lifespan, so we design encryption and authentication that stay efficient over that span and provide forward secrecy.</p>
+        </li>
+        <li class="objective">
+          <div class="num" aria-hidden="true">04</div>
+          <h3>Ensuring Trustworthiness</h3>
+          <p>Confidentiality, integrity and authentication through quantum-resistant methods, upholding IIoT security, safety, privacy, resilience and reliability.</p>
+        </li>
+        <li class="objective">
+          <div class="num" aria-hidden="true">05</div>
+          <h3>Efficient Security Solutions</h3>
+          <p>A practical balance of cost and performance, evaluated through key performance indicators.</p>
+        </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="research" class="research" aria-labelledby="research-title">
+    <h2 id="research-title" class="section-title">Our Published and Ongoing Research</h2>
+    <p class="section-intro">Peer-reviewed results and work in progress on quantum-safe cryptography for industrial systems.</p>
+    <div class="container cards">
+
+      <article class="card">
+        <img src="assets/img/research/iosha.jpg" alt="PQC lock illustration" width="600" height="600" loading="lazy">
+        <div class="card-body">
+          <div class="card-meta"><span class="badge badge--published">Published</span><span>IEEE QCNC 2024 · Kanazawa</span></div>
+          <h3>IOSHA: An Enhanced Hash Function for Secure and Efficient Key Generation in CRYSTALS-Dilithium for IoT</h3>
+          <p>An enhanced hash function that makes key generation in the CRYSTALS-Dilithium signature scheme more secure and efficient on IoT devices.</p>
+          <a class="link-strong" href="research/iosha/">Read more →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="assets/img/research/dilisaes.jpg" alt="PQC in IIoT – industrial valve and control cabinet" width="600" height="600" loading="lazy">
+        <div class="card-body">
+          <div class="card-meta"><span class="badge badge--published">Published</span><span>Springer</span></div>
+          <h3>DILISAES: An Experimental Lattice-Based Post-Quantum Signcryption Scheme</h3>
+          <p>A lattice-based signcryption scheme that signs and encrypts in a single step and stays secure against insider attacks.</p>
+          <a class="link-strong" href="research/dilisaes/">Read more →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="assets/img/research/new-research.jpg" alt="Glowing industrial hardware" width="560" height="350" loading="lazy">
+        <div class="card-body">
+          <div class="card-meta"><span class="badge badge--ongoing">Ongoing</span><span>[Topic]</span></div>
+          <h3>[Research title]</h3>
+          <p>[Short description of this research in one or two sentences.]</p>
+          <a class="link-strong" href="research/new-research/">Read more →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="assets/img/research/mirai-shield.jpg" alt="Industrial plant at night" width="800" height="500" loading="lazy">
+        <div class="card-body">
+          <div class="card-meta"><span class="badge badge--ongoing">Ongoing</span><span>PQC migration</span></div>
+          <h3>MIRAI Shield: Conduit-Aware PQC Migration for IIoT</h3>
+          <p>A framework that inventories industrial conduits across Purdue levels and recommends PQC algorithms and migration priorities, validated with industrial security experts.</p>
+          <a class="link-strong" href="research/mirai-shield/">Read more →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="assets/img/research/dilisaes-multi-receiver.jpg" alt="Stacked industrial containers" width="600" height="375" loading="lazy">
+        <div class="card-body">
+          <div class="card-meta"><span class="badge badge--ongoing">Ongoing</span><span>Signcryption</span></div>
+          <h3>Multi-Receiver DILISAES</h3>
+          <p>Extending DILISAES to multi-user, multi-receiver settings for secure aggregation in federated learning and distributed systems.</p>
+          <a class="link-strong" href="research/dilisaes-multi-receiver/">Read more →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="assets/img/research/pqc-ppfl.jpg" alt="Industrial pipe structures at night" width="800" height="500" loading="lazy">
+        <div class="card-body">
+          <div class="card-meta"><span class="badge badge--ongoing">Ongoing</span><span>Privacy-preserving ML</span></div>
+          <h3>PQC-Resilient Privacy-Preserving Federated Learning</h3>
+          <p>Federated anomaly detection for IIoT that accounts for how PQC overhead creates stragglers and dropouts on constrained devices.</p>
+          <a class="link-strong" href="research/pqc-ppfl/">Read more →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer id="contact" class="site-footer">
+  <div class="container">
+    <h2>Contact</h2>
+    <p><strong>Email:</strong> <a href="mailto:rownak.borhan.qx4@naist.ac.jp">rownak.borhan.qx4@naist.ac.jp</a></p>
+    <p><strong>Telephone:</strong> +81 070 9173 1140</p>
+    <p><strong>Address:</strong> Cyber Resilience Laboratory (IPlab), Nara Institute of Science and Technology, Nara, Japan 630-0192</p>
+    <p class="copyright">© IPLAB, NAIST. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
