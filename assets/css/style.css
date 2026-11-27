@@ -210,6 +210,51 @@ a:hover { color: var(--ink); }
 .card p { margin: 0 0 12px; font-size: 15px; line-height: 1.6; color: var(--muted); }
 .card .link-strong { margin-top: auto; }
 
+/* ---------- Home: MIRAI Shield call to action ---------- */
+
+.mirai-cta {
+  position: relative; overflow: hidden; padding: 76px 0;
+  color: var(--white);
+  background:
+    linear-gradient(105deg, rgba(18,30,36,0.95) 0%, rgba(38,50,56,0.88) 54%, rgba(25,55,70,0.76) 100%),
+    url("../img/research/mirai-shield.jpg") center 56% / cover no-repeat;
+}
+.mirai-cta__panel {
+  position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 32px 56px; padding: 44px 48px;
+  background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.2); border-radius: 8px;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.18);
+}
+.mirai-cta__panel::before {
+  content: ""; position: absolute; inset: 0 auto 0 0; width: 5px;
+  background: linear-gradient(var(--blue), var(--accent)); border-radius: 8px 0 0 8px;
+}
+.mirai-cta__copy { flex: 1 1 560px; min-width: 0; }
+.mirai-cta__eyebrow {
+  margin: 0 0 12px; color: #A9D7EA;
+  font-size: 13px; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase;
+}
+.mirai-cta h2 {
+  margin: 0 0 16px; color: var(--white);
+  font-family: var(--font-display); font-size: clamp(30px, 4vw, 44px); font-weight: 400; line-height: 1.15;
+  letter-spacing: 0.3px;
+}
+.mirai-cta__copy > p:last-child {
+  margin: 0; max-width: 760px; color: #E3EBEF; font-size: 17px; line-height: 1.7;
+}
+.btn--mirai {
+  flex: 0 0 auto; min-height: 60px; padding: 0 32px;
+  background: var(--accent); color: var(--ink); font-size: 17px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.22);
+}
+.btn--mirai:hover { background: #F19A48; color: var(--ink); transform: translateY(-1px); }
+
+@media (max-width: 700px) {
+  .mirai-cta { padding: 56px 0; }
+  .mirai-cta__panel { padding: 34px 28px 34px 32px; }
+  .btn--mirai { width: 100%; }
+}
+
 /* ---------- Inner pages: banner ---------- */
 
 .page-hero {
